@@ -8,7 +8,7 @@ Micro1 hackathon
 
 ---
 
-## 🎯 Intended User & The Bottleneck
+## 🎯 Intended User & The Bottleneck:
 
 👤 **Intended User:** 
 Clinical operations managers, healthcare compliance officers, and medical billing auditors handling high-volume prior authorization and chart audits.
@@ -21,7 +21,7 @@ Automating routine clinical compliance pre-checks drastically reduces administra
 
 ---
 
-## ⚙️ System Prompt & Agent Architecture
+## ⚙️ System Prompt & Agent Architecture:
 
 The agent is structured using strict system guardrails and deterministic validation tool-bindings to ensure clinical accuracy and zero hallucinations.
 
@@ -44,7 +44,7 @@ Rules for auditing:
 
 ---
 
-## Changelog
+## Changelog:
 
 
 | Stage | What You Tried and Why | Evidence | Learning |
